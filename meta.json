@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-03T00:00:14",
+  "generated_at": "2026-12-04T00:00:16",
   "articles": [
-    {
-      "title": "2026-11-27日周五刷卡指南",
-      "url": "https://www.zrfan.com/8956.html",
-      "date": "2026-11-27"
-    },
     {
       "title": "2026-11-28日周六刷卡指南",
       "url": "https://www.zrfan.com/8957.html",
@@ -35,15 +30,20 @@
       "title": "2026-12-3日周四刷卡指南",
       "url": "https://www.zrfan.com/8973.html",
       "date": "2026-12-03"
+    },
+    {
+      "title": "2026-12-4日周五刷卡指南",
+      "url": "https://www.zrfan.com/8975.html",
+      "date": "2026-12-04"
     }
   ],
-  "n_events": 197,
+  "n_events": 196,
   "n_timed": 126,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 25,
+      "count": 24,
       "timed": 15
     },
     {
@@ -55,8 +55,8 @@
     {
       "bank": "邮储银行",
       "slug": "psbc",
-      "count": 21,
-      "timed": 14
+      "count": 20,
+      "timed": 13
     },
     {
       "bank": "中国银行",
@@ -79,8 +79,8 @@
     {
       "bank": "民生银行",
       "slug": "cmbc",
-      "count": 11,
-      "timed": 8
+      "count": 12,
+      "timed": 9
     },
     {
       "bank": "交通银行",
@@ -219,7 +219,7 @@
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 71,
+      "count": 70,
       "timed": 0
     }
   ],

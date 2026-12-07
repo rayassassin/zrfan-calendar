@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-07T00:00:14",
+  "generated_at": "2026-12-08T00:00:14",
   "articles": [
     {
       "title": "2026-12-1日周二刷卡指南",
-      "url": "https://www.zrfan.com/8966.html",
+      "url": "https://www.zrfan.com/8982.html",
       "date": "2026-12-01"
     },
     {
@@ -37,14 +37,14 @@
       "date": "2026-12-07"
     }
   ],
-  "n_events": 202,
-  "n_timed": 132,
+  "n_events": 204,
+  "n_timed": 133,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 25,
-      "timed": 15
+      "count": 28,
+      "timed": 17
     },
     {
       "bank": "兴业银行",
@@ -59,16 +59,16 @@
       "timed": 14
     },
     {
-      "bank": "中国银行",
-      "slug": "boc",
-      "count": 19,
-      "timed": 12
-    },
-    {
       "bank": "邮储银行",
       "slug": "psbc",
       "count": 19,
       "timed": 13
+    },
+    {
+      "bank": "中国银行",
+      "slug": "boc",
+      "count": 18,
+      "timed": 11
     },
     {
       "bank": "浦发银行",
@@ -97,20 +97,20 @@
     {
       "bank": "交通银行",
       "slug": "bocom",
-      "count": 9,
-      "timed": 8
+      "count": 8,
+      "timed": 7
+    },
+    {
+      "bank": "光大银行",
+      "slug": "ceb",
+      "count": 7,
+      "timed": 6
     },
     {
       "bank": "华夏银行",
       "slug": "hxb",
       "count": 7,
       "timed": 4
-    },
-    {
-      "bank": "光大银行",
-      "slug": "ceb",
-      "count": 6,
-      "timed": 5
     },
     {
       "bank": "其他优惠",
@@ -213,13 +213,13 @@
     {
       "name": "每月固定日",
       "slug": "t-monthly",
-      "count": 1,
-      "timed": 1
+      "count": 2,
+      "timed": 2
     },
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 70,
+      "count": 71,
       "timed": 0
     }
   ],

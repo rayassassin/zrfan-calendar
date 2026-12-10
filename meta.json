@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-10T00:00:16",
+  "generated_at": "2026-12-11T00:00:14",
   "articles": [
     {
       "title": "2026-12-1日周二刷卡指南",
       "url": "https://www.zrfan.com/8982.html",
       "date": "2026-12-01"
-    },
-    {
-      "title": "2026-12-4日周五刷卡指南",
-      "url": "https://www.zrfan.com/8975.html",
-      "date": "2026-12-04"
     },
     {
       "title": "2026-12-5日周六刷卡指南",
@@ -35,28 +30,33 @@
       "title": "2026-12-10日周四刷卡指南",
       "url": "https://www.zrfan.com/8986.html",
       "date": "2026-12-10"
+    },
+    {
+      "title": "2026-12-11日周五刷卡指南",
+      "url": "https://www.zrfan.com/8997.html",
+      "date": "2026-12-11"
     }
   ],
-  "n_events": 209,
+  "n_events": 206,
   "n_timed": 137,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 27,
+      "count": 25,
       "timed": 15
+    },
+    {
+      "bank": "工商银行",
+      "slug": "icbc",
+      "count": 22,
+      "timed": 16
     },
     {
       "bank": "兴业银行",
       "slug": "cib",
       "count": 21,
       "timed": 10
-    },
-    {
-      "bank": "工商银行",
-      "slug": "icbc",
-      "count": 21,
-      "timed": 15
     },
     {
       "bank": "邮储银行",
@@ -91,8 +91,8 @@
     {
       "bank": "上海银行",
       "slug": "bos",
-      "count": 9,
-      "timed": 5
+      "count": 8,
+      "timed": 4
     },
     {
       "bank": "交通银行",
@@ -113,12 +113,6 @@
       "timed": 4
     },
     {
-      "bank": "其他优惠",
-      "slug": "other",
-      "count": 6,
-      "timed": 3
-    },
-    {
       "bank": "广发银行",
       "slug": "cgb",
       "count": 6,
@@ -133,6 +127,12 @@
     {
       "bank": "中信银行",
       "slug": "citic",
+      "count": 5,
+      "timed": 3
+    },
+    {
+      "bank": "其他优惠",
+      "slug": "other",
       "count": 5,
       "timed": 3
     },
@@ -219,7 +219,7 @@
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 72,
+      "count": 69,
       "timed": 0
     }
   ],

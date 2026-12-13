@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-13T00:00:14",
+  "generated_at": "2026-12-14T00:00:15",
   "articles": [
-    {
-      "title": "2026-12-7日周一刷卡指南",
-      "url": "https://www.zrfan.com/8981.html",
-      "date": "2026-12-07"
-    },
     {
       "title": "2026-12-8日周二刷卡指南",
       "url": "https://www.zrfan.com/8982.html",
@@ -35,10 +30,15 @@
       "title": "2026-12-13日周日刷卡指南",
       "url": "https://www.zrfan.com/8999.html",
       "date": "2026-12-13"
+    },
+    {
+      "title": "2026-12-14日周一刷卡指南",
+      "url": "https://www.zrfan.com/9000.html",
+      "date": "2026-12-14"
     }
   ],
-  "n_events": 212,
-  "n_timed": 138,
+  "n_events": 210,
+  "n_timed": 136,
   "calendars": [
     {
       "bank": "农业银行",
@@ -50,7 +50,7 @@
       "bank": "工商银行",
       "slug": "icbc",
       "count": 22,
-      "timed": 16
+      "timed": 15
     },
     {
       "bank": "兴业银行",
@@ -65,28 +65,28 @@
       "timed": 13
     },
     {
-      "bank": "中国银行",
-      "slug": "boc",
-      "count": 18,
-      "timed": 11
-    },
-    {
       "bank": "浦发银行",
       "slug": "spdb",
       "count": 18,
       "timed": 12
     },
     {
-      "bank": "民生银行",
-      "slug": "cmbc",
-      "count": 13,
-      "timed": 10
+      "bank": "中国银行",
+      "slug": "boc",
+      "count": 17,
+      "timed": 11
     },
     {
       "bank": "交通银行",
       "slug": "bocom",
       "count": 12,
       "timed": 7
+    },
+    {
+      "bank": "民生银行",
+      "slug": "cmbc",
+      "count": 12,
+      "timed": 9
     },
     {
       "bank": "建设银行",
@@ -165,8 +165,8 @@
     {
       "name": "每日固定",
       "slug": "t-daily",
-      "count": 91,
-      "timed": 91
+      "count": 90,
+      "timed": 90
     },
     {
       "name": "周一",
@@ -207,8 +207,8 @@
     {
       "name": "周日",
       "slug": "t-sun",
-      "count": 7,
-      "timed": 7
+      "count": 6,
+      "timed": 6
     },
     {
       "name": "每月固定日",

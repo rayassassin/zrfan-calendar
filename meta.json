@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-19T00:00:14",
+  "generated_at": "2026-12-20T00:00:15",
   "articles": [
-    {
-      "title": "2026-12-13日周日刷卡指南",
-      "url": "https://www.zrfan.com/8999.html",
-      "date": "2026-12-13"
-    },
     {
       "title": "2026-12-14日周一刷卡指南",
       "url": "https://www.zrfan.com/9000.html",
@@ -35,16 +30,27 @@
       "title": "2026-12-19日周六刷卡指南",
       "url": "https://www.zrfan.com/9007.html",
       "date": "2026-12-19"
+    },
+    {
+      "title": "2026-12-20日周日刷卡指南",
+      "url": "https://www.zrfan.com/9009.html",
+      "date": "2026-12-20"
     }
   ],
-  "n_events": 207,
-  "n_timed": 134,
+  "n_events": 212,
+  "n_timed": 138,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 26,
+      "count": 27,
       "timed": 13
+    },
+    {
+      "bank": "工商银行",
+      "slug": "icbc",
+      "count": 22,
+      "timed": 15
     },
     {
       "bank": "兴业银行",
@@ -53,27 +59,27 @@
       "timed": 10
     },
     {
-      "bank": "工商银行",
-      "slug": "icbc",
-      "count": 21,
-      "timed": 14
-    },
-    {
       "bank": "浦发银行",
       "slug": "spdb",
-      "count": 19,
-      "timed": 13
+      "count": 20,
+      "timed": 14
     },
     {
       "bank": "邮储银行",
       "slug": "psbc",
-      "count": 19,
-      "timed": 13
+      "count": 20,
+      "timed": 14
     },
     {
       "bank": "中国银行",
       "slug": "boc",
       "count": 17,
+      "timed": 11
+    },
+    {
+      "bank": "民生银行",
+      "slug": "cmbc",
+      "count": 13,
       "timed": 11
     },
     {
@@ -89,28 +95,22 @@
       "timed": 7
     },
     {
-      "bank": "民生银行",
-      "slug": "cmbc",
-      "count": 11,
-      "timed": 9
-    },
-    {
       "bank": "上海银行",
       "slug": "bos",
       "count": 8,
       "timed": 4
     },
     {
-      "bank": "光大银行",
-      "slug": "ceb",
-      "count": 7,
-      "timed": 6
-    },
-    {
       "bank": "华夏银行",
       "slug": "hxb",
       "count": 7,
       "timed": 4
+    },
+    {
+      "bank": "光大银行",
+      "slug": "ceb",
+      "count": 6,
+      "timed": 5
     },
     {
       "bank": "广发银行",
@@ -159,8 +159,8 @@
     {
       "name": "每日固定",
       "slug": "t-daily",
-      "count": 90,
-      "timed": 90
+      "count": 91,
+      "timed": 91
     },
     {
       "name": "周一",
@@ -195,14 +195,14 @@
     {
       "name": "周六",
       "slug": "t-sat",
-      "count": 13,
-      "timed": 13
+      "count": 15,
+      "timed": 15
     },
     {
       "name": "周日",
       "slug": "t-sun",
-      "count": 6,
-      "timed": 6
+      "count": 9,
+      "timed": 9
     },
     {
       "name": "每月固定日",
@@ -213,7 +213,7 @@
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 73,
+      "count": 74,
       "timed": 0
     }
   ],

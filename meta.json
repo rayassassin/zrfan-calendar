@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-27T00:00:14",
+  "generated_at": "2026-12-28T00:00:15",
   "articles": [
-    {
-      "title": "2026-12-21日周一刷卡指南",
-      "url": "https://www.zrfan.com/9010.html",
-      "date": "2026-12-21"
-    },
     {
       "title": "2026-12-22日周二刷卡指南",
       "url": "https://www.zrfan.com/9011.html",
@@ -35,16 +30,21 @@
       "title": "2026-12-27日周日刷卡指南",
       "url": "https://www.zrfan.com/9017.html",
       "date": "2026-12-27"
+    },
+    {
+      "title": "2026-12-28日周一刷卡指南",
+      "url": "https://www.zrfan.com/9018.html",
+      "date": "2026-12-28"
     }
   ],
-  "n_events": 201,
-  "n_timed": 129,
+  "n_events": 198,
+  "n_timed": 126,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 28,
-      "timed": 14
+      "count": 27,
+      "timed": 13
     },
     {
       "bank": "兴业银行",
@@ -77,16 +77,16 @@
       "timed": 8
     },
     {
-      "bank": "民生银行",
-      "slug": "cmbc",
-      "count": 11,
-      "timed": 9
-    },
-    {
       "bank": "上海银行",
       "slug": "bos",
       "count": 8,
       "timed": 4
+    },
+    {
+      "bank": "民生银行",
+      "slug": "cmbc",
+      "count": 8,
+      "timed": 6
     },
     {
       "bank": "交通银行",
@@ -137,6 +137,12 @@
       "timed": 4
     },
     {
+      "bank": "光大银行",
+      "slug": "ceb",
+      "count": 3,
+      "timed": 2
+    },
+    {
       "bank": "平安银行",
       "slug": "pingan",
       "count": 3,
@@ -149,12 +155,6 @@
       "timed": 3
     },
     {
-      "bank": "光大银行",
-      "slug": "ceb",
-      "count": 2,
-      "timed": 1
-    },
-    {
       "bank": "北京银行",
       "slug": "bob",
       "count": 1,
@@ -165,8 +165,8 @@
     {
       "name": "每日固定",
       "slug": "t-daily",
-      "count": 89,
-      "timed": 89
+      "count": 88,
+      "timed": 88
     },
     {
       "name": "周一",
@@ -201,14 +201,14 @@
     {
       "name": "周六",
       "slug": "t-sat",
-      "count": 2,
-      "timed": 2
+      "count": 3,
+      "timed": 3
     },
     {
       "name": "周日",
       "slug": "t-sun",
-      "count": 3,
-      "timed": 3
+      "count": 1,
+      "timed": 1
     },
     {
       "name": "每月固定日",

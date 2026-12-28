@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-28T00:00:15",
+  "generated_at": "2026-12-29T00:00:13",
   "articles": [
-    {
-      "title": "2026-12-22日周二刷卡指南",
-      "url": "https://www.zrfan.com/9011.html",
-      "date": "2026-12-22"
-    },
     {
       "title": "2026-12-23日周三刷卡指南",
       "url": "https://www.zrfan.com/9012.html",
@@ -35,28 +30,33 @@
       "title": "2026-12-28日周一刷卡指南",
       "url": "https://www.zrfan.com/9018.html",
       "date": "2026-12-28"
+    },
+    {
+      "title": "2026-12-29日周二刷卡指南",
+      "url": "https://www.zrfan.com/9020.html",
+      "date": "2026-12-29"
     }
   ],
   "n_events": 198,
-  "n_timed": 126,
+  "n_timed": 125,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 27,
-      "timed": 13
-    },
-    {
-      "bank": "兴业银行",
-      "slug": "cib",
-      "count": 19,
-      "timed": 8
+      "count": 26,
+      "timed": 12
     },
     {
       "bank": "工商银行",
       "slug": "icbc",
       "count": 19,
       "timed": 12
+    },
+    {
+      "bank": "兴业银行",
+      "slug": "cib",
+      "count": 18,
+      "timed": 7
     },
     {
       "bank": "邮储银行",
@@ -73,8 +73,8 @@
     {
       "bank": "浦发银行",
       "slug": "spdb",
-      "count": 14,
-      "timed": 8
+      "count": 13,
+      "timed": 7
     },
     {
       "bank": "上海银行",
@@ -131,20 +131,20 @@
       "timed": 3
     },
     {
-      "bank": "浙商银行",
-      "slug": "czbank",
-      "count": 5,
-      "timed": 4
-    },
-    {
       "bank": "光大银行",
       "slug": "ceb",
-      "count": 3,
+      "count": 4,
       "timed": 2
     },
     {
       "bank": "平安银行",
       "slug": "pingan",
+      "count": 3,
+      "timed": 2
+    },
+    {
+      "bank": "浙商银行",
+      "slug": "czbank",
       "count": 3,
       "timed": 2
     },
@@ -165,14 +165,14 @@
     {
       "name": "每日固定",
       "slug": "t-daily",
-      "count": 88,
-      "timed": 88
+      "count": 87,
+      "timed": 87
     },
     {
       "name": "周一",
       "slug": "t-mon",
-      "count": 5,
-      "timed": 5
+      "count": 1,
+      "timed": 1
     },
     {
       "name": "周二",
@@ -219,7 +219,7 @@
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 72,
+      "count": 73,
       "timed": 0
     }
   ],

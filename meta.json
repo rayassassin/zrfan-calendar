@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-31T00:00:15",
+  "generated_at": "2027-01-01T00:00:13",
   "articles": [
-    {
-      "title": "2026-12-25日周五刷卡指南",
-      "url": "https://www.zrfan.com/9015.html",
-      "date": "2026-12-25"
-    },
     {
       "title": "2026-12-26日周六刷卡指南",
       "url": "https://www.zrfan.com/9016.html",
@@ -35,75 +30,74 @@
       "title": "2026-12-31日周四刷卡指南",
       "url": "https://www.zrfan.com/9023.html",
       "date": "2026-12-31"
+    },
+    {
+      "title": "2027-1-1日周五刷卡指南",
+      "url": "https://www.zrfan.com/9027.html",
+      "date": "2027-01-01"
     }
   ],
-  "n_events": 198,
-  "n_timed": 120,
+  "n_events": 118,
+  "n_timed": 74,
   "calendars": [
     {
       "bank": "农业银行",
       "slug": "abc",
-      "count": 25,
+      "count": 22,
       "timed": 10
-    },
-    {
-      "bank": "工商银行",
-      "slug": "icbc",
-      "count": 18,
-      "timed": 11
     },
     {
       "bank": "邮储银行",
       "slug": "psbc",
-      "count": 17,
+      "count": 18,
       "timed": 11
     },
     {
       "bank": "兴业银行",
       "slug": "cib",
-      "count": 16,
-      "timed": 5
-    },
-    {
-      "bank": "中国银行",
-      "slug": "boc",
-      "count": 15,
-      "timed": 9
-    },
-    {
-      "bank": "上海银行",
-      "slug": "bos",
-      "count": 9,
-      "timed": 4
-    },
-    {
-      "bank": "浦发银行",
-      "slug": "spdb",
       "count": 9,
       "timed": 3
     },
     {
-      "bank": "民生银行",
-      "slug": "cmbc",
+      "bank": "光大银行",
+      "slug": "ceb",
       "count": 8,
-      "timed": 6
+      "timed": 5
     },
     {
-      "bank": "交通银行",
-      "slug": "bocom",
+      "bank": "工商银行",
+      "slug": "icbc",
       "count": 7,
       "timed": 4
     },
     {
+      "bank": "上海银行",
+      "slug": "bos",
+      "count": 6,
+      "timed": 2
+    },
+    {
+      "bank": "交通银行",
+      "slug": "bocom",
+      "count": 6,
+      "timed": 6
+    },
+    {
       "bank": "华夏银行",
       "slug": "hxb",
-      "count": 7,
-      "timed": 1
+      "count": 6,
+      "timed": 4
+    },
+    {
+      "bank": "广发银行",
+      "slug": "cgb",
+      "count": 6,
+      "timed": 4
     },
     {
       "bank": "建设银行",
       "slug": "ccb",
-      "count": 7,
+      "count": 6,
       "timed": 4
     },
     {
@@ -113,46 +107,46 @@
       "timed": 3
     },
     {
-      "bank": "广发银行",
-      "slug": "cgb",
-      "count": 5,
-      "timed": 4
-    },
-    {
-      "bank": "招商银行",
-      "slug": "cmb",
+      "bank": "中国银行",
+      "slug": "boc",
       "count": 5,
       "timed": 3
     },
     {
-      "bank": "光大银行",
-      "slug": "ceb",
+      "bank": "招商银行",
+      "slug": "cmb",
       "count": 4,
-      "timed": 2
+      "timed": 3
     },
     {
-      "bank": "其他优惠",
-      "slug": "other",
+      "bank": "民生银行",
+      "slug": "cmbc",
       "count": 4,
+      "timed": 4
+    },
+    {
+      "bank": "银联云闪付",
+      "slug": "unionpay",
+      "count": 4,
+      "timed": 3
+    },
+    {
+      "bank": "浦发银行",
+      "slug": "spdb",
+      "count": 3,
       "timed": 2
     },
     {
       "bank": "平安银行",
       "slug": "pingan",
-      "count": 3,
-      "timed": 2
+      "count": 2,
+      "timed": 0
     },
     {
       "bank": "浙商银行",
       "slug": "czbank",
-      "count": 3,
+      "count": 2,
       "timed": 2
-    },
-    {
-      "bank": "银联云闪付",
-      "slug": "unionpay",
-      "count": 3,
-      "timed": 3
     },
     {
       "bank": "北京银行",
@@ -165,8 +159,8 @@
     {
       "name": "每日固定",
       "slug": "t-daily",
-      "count": 83,
-      "timed": 83
+      "count": 61,
+      "timed": 61
     },
     {
       "name": "周一",
@@ -181,16 +175,10 @@
       "timed": 1
     },
     {
-      "name": "周四",
-      "slug": "t-thu",
-      "count": 2,
-      "timed": 2
-    },
-    {
       "name": "周五",
       "slug": "t-fri",
-      "count": 1,
-      "timed": 1
+      "count": 7,
+      "timed": 7
     },
     {
       "name": "周六",
@@ -213,7 +201,7 @@
     {
       "name": "期内随时可参与",
       "slug": "t-anytime",
-      "count": 78,
+      "count": 44,
       "timed": 0
     }
   ],
